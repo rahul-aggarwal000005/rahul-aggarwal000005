@@ -85,8 +85,8 @@ My recent work is **frontend-led** with React, Next.js and TypeScript, built on 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=rahul-aggarwal000005&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="Rahul's GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahul-aggarwal000005&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="165" alt="Most used languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rahul-aggarwal000005&theme=tokyonight" height="165" alt="Rahul's GitHub profile summary" />
+<img src="https://streak-stats.demolab.com?user=rahul-aggarwal000005&theme=tokyonight&hide_border=true" height="165" alt="Rahul's contribution streak" />
 
 <br/><br/>
 
